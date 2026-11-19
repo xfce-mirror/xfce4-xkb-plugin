@@ -4,14 +4,15 @@
 # 
 # Translators:
 # Rihards Priedītis <rprieditis@gmail.com>, 2009
+# Rihards Priedītis <rprieditis@gmail.com>, 2007,2009,2026
 # Rihards Prieditis <rprieditis@inbox.lv>, 2007
 msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2024-04-07 00:58+0200\n"
+"POT-Creation-Date: 2025-10-24 13:07+0200\n"
 "PO-Revision-Date: 2013-07-03 19:34+0000\n"
-"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>, 2009\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>, 2007,2009,2026\n"
 "Language-Team: Latvian (http://app.transifex.com/xfce/xfce-panel-plugins/language/lv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -21,124 +22,132 @@ msgstr ""
 
 #: panel-plugin/xkb-dialog.c:92
 msgid "This option is not available for current layout style"
-msgstr ""
+msgstr "Šī opcija nav pieejama pašreizējam izkārtojuma stilam"
 
-#: panel-plugin/xkb-dialog.c:126 panel-plugin/xkb.desktop.in:4
+#: panel-plugin/xkb-dialog.c:138 panel-plugin/xkb.desktop.in:4
 msgid "Keyboard Layouts"
-msgstr "Klaviatūras izkārtojumi"
+msgstr "Tastatūras izkārtojumi"
 
 #: panel-plugin/xkb-dialog.c:139
+msgid "_Close"
+msgstr "_Aizvērt"
+
+#: panel-plugin/xkb-dialog.c:152
 msgid "Appearance"
 msgstr "Izskats"
 
-#: panel-plugin/xkb-dialog.c:152
+#: panel-plugin/xkb-dialog.c:165
 msgid "Show layout as:"
-msgstr "Rādīt izkārtojumu, kā:"
+msgstr "Rādīt izkārtojumu kā:"
 
-#: panel-plugin/xkb-dialog.c:158
+#: panel-plugin/xkb-dialog.c:171
 msgid "image"
 msgstr "attēlu"
 
-#: panel-plugin/xkb-dialog.c:159
+#: panel-plugin/xkb-dialog.c:172
 msgid "text"
 msgstr "tekstu"
 
-#: panel-plugin/xkb-dialog.c:160
-msgid "system"
-msgstr ""
-
-#: panel-plugin/xkb-dialog.c:166
-msgid "Layout name:"
-msgstr ""
-
-#: panel-plugin/xkb-dialog.c:172
-msgid "country"
-msgstr ""
-
 #: panel-plugin/xkb-dialog.c:173
-msgid "language"
-msgstr ""
+msgid "system"
+msgstr "sistēmas"
 
 #: panel-plugin/xkb-dialog.c:179
-msgid "Widget size:"
-msgstr ""
+msgid "Layout name:"
+msgstr "Izkārtojuma nosaukums:"
+
+#: panel-plugin/xkb-dialog.c:185
+msgid "country"
+msgstr "valsts"
+
+#: panel-plugin/xkb-dialog.c:186
+msgid "language"
+msgstr "valoda"
 
 #: panel-plugin/xkb-dialog.c:192
-msgid "Caps Lock indicator:"
-msgstr ""
+msgid "Widget size:"
+msgstr "Logdaļas izmērs:"
 
 #: panel-plugin/xkb-dialog.c:205
-msgid "Show notifications on layout change:"
-msgstr ""
+msgid "Caps Lock indicator:"
+msgstr "Caps Lock indikators:"
 
 #: panel-plugin/xkb-dialog.c:218
-msgid "Tooltip icon:"
-msgstr ""
+msgid "Show notifications on layout change:"
+msgstr "Mainot izkārtojumu, rādīt paziņojumus:"
 
-#: panel-plugin/xkb-dialog.c:230
-msgid "Behavior"
-msgstr ""
+#: panel-plugin/xkb-dialog.c:231
+msgid "Tooltip icon:"
+msgstr "Paskaidres ikona:"
 
 #: panel-plugin/xkb-dialog.c:243
-msgid "Manage layout:"
-msgstr "Pārvaldīt izkārtojumu"
+msgid "Behavior"
+msgstr "Uzvedība"
 
-#: panel-plugin/xkb-dialog.c:249
+#: panel-plugin/xkb-dialog.c:256
+msgid "Manage layout:"
+msgstr "Pārvaldīt izkārtojumu:"
+
+#: panel-plugin/xkb-dialog.c:262
 msgid "globally"
 msgstr "globāli"
 
-#: panel-plugin/xkb-dialog.c:250
+#: panel-plugin/xkb-dialog.c:263
 msgid "per window"
-msgstr "pa logam"
+msgstr "katram logam"
 
-#: panel-plugin/xkb-dialog.c:251
+#: panel-plugin/xkb-dialog.c:264
 msgid "per application"
-msgstr "pa aplikācijai"
+msgstr "katrai lietotnei"
 
-#: panel-plugin/xkb-dialog.c:274
+#: panel-plugin/xkb-dialog.c:287
 #, c-format
 msgid ""
 "Use <a href=\"keyboard-settings:\">Keyboard Settings</a> to set available "
 "layouts; reopen this dialog to load changes. New windows start with '%s' "
 "(default layout), except as specified for the other layouts:"
-msgstr ""
+msgstr "Pieejamos izkārtojumus iestatiet <a href=\"keyboard-settings:\">tastatūras iestatījumos</a>; lai ielādētu izmaiņas, atveriet šo dialoglodziņu vēlreiz. Jauni logi startē ar „%s” (noklusējuma izkārtojums), izņemot citiem izkārtojumiem norādītos:"
 
-#: panel-plugin/xkb-dialog.c:295
+#: panel-plugin/xkb-dialog.c:308
 msgid "Window classes, comma-separated:"
-msgstr ""
+msgstr "Logu klases, atdalītas ar komatiem:"
 
-#: panel-plugin/xkb-dialog.c:306
+#: panel-plugin/xkb-dialog.c:319
 #, c-format
 msgid "%s_%d (layout %d):"
-msgstr ""
+msgstr "%s_%d (%d. izkārtojums):"
 
-#: panel-plugin/xkb-dialog.c:307
+#: panel-plugin/xkb-dialog.c:320
 #, c-format
 msgid "%s (layout %d):"
-msgstr ""
+msgstr "%s (%d. izkārtojums):"
 
-#: panel-plugin/xkb-dialog.c:326
+#: panel-plugin/xkb-dialog.c:339
 msgid ""
 "Enter a comma-separated list of window classes which will default to this "
 "layout."
-msgstr ""
+msgstr "Ievadiet ar komatiem atdalītu logu klašu sarakstu, kurām pēc noklusējuma būs šis izkārtojums."
 
-#: panel-plugin/xkb-dialog.c:409
+#: panel-plugin/xkb-dialog.c:421
 msgid "Keyboard Layouts Plugin"
-msgstr "Klaviatūras izkārtojuma spraudnis"
+msgstr "Tastatūras izkārtojumu spraudnis"
 
-#: panel-plugin/xkb-dialog.c:411
+#: panel-plugin/xkb-dialog.c:423
 msgid "Allows you to configure and use multiple keyboard layouts."
-msgstr "Ļauj konfigurēt un izmantot vairākus klaviatūru izkārtojumus"
+msgstr "Ļauj konfigurēt un izmantot vairākus tastatūras izkārtojumus."
 
-#: panel-plugin/xkb-plugin.c:252
+#: panel-plugin/xkb-plugin.c:200
+msgid "Unsupported windowing environment"
+msgstr "Neatbalstīta logu vide"
+
+#: panel-plugin/xkb-plugin.c:271
 msgid "Keyboard settings"
-msgstr ""
+msgstr "Tastatūras iestatījumi"
 
-#: panel-plugin/xkb-plugin.c:524
+#: panel-plugin/xkb-plugin.c:552
 msgid "Keyboard layout changed"
-msgstr ""
+msgstr "Tastatūras izkārtojums mainīts"
 
 #: panel-plugin/xkb.desktop.in:5
 msgid "Keyboard layouts setup and switch plugin"
-msgstr "Klaviatūras izkārtojuma uzstādījumi un pārslēgšanas spraudnis"
+msgstr "Spraudnis tastatūras izkārtojumu iestatīšanai un pārslēgšanai"
