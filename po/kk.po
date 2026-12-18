@@ -20,7 +20,7 @@ msgstr ""
 
 #: panel-plugin/xkb-dialog.c:92
 msgid "This option is not available for current layout style"
-msgstr "Бұл опция ағымдағы жайма стилі үшін қолжетерсіз"
+msgstr "Бұл опция ағымдағы жайма стилі үшін қолжетімсіз"
 
 #: panel-plugin/xkb-dialog.c:138 panel-plugin/xkb.desktop.in:4
 msgid "Keyboard Layouts"
@@ -32,11 +32,11 @@ msgstr "_Жабу"
 
 #: panel-plugin/xkb-dialog.c:152
 msgid "Appearance"
-msgstr "Сыртқы түрі"
+msgstr "Сыртқы көрініс"
 
 #: panel-plugin/xkb-dialog.c:165
 msgid "Show layout as:"
-msgstr "Жайманы қалайша көрсету:"
+msgstr "Жайманы көрсету тәсілі:"
 
 #: panel-plugin/xkb-dialog.c:171
 msgid "image"
@@ -72,23 +72,23 @@ msgstr "Caps Lock индикаторы:"
 
 #: panel-plugin/xkb-dialog.c:218
 msgid "Show notifications on layout change:"
-msgstr "Пернетақта жаймасы ауыстырылған кезде хабарламаны көрсету:"
+msgstr "Пернетақта жаймасы ауысқанда хабарландыру көрсету:"
 
 #: panel-plugin/xkb-dialog.c:231
 msgid "Tooltip icon:"
-msgstr "Қалқымалы таңбаша:"
+msgstr "Қалқымалы кеңес таңбашасы:"
 
 #: panel-plugin/xkb-dialog.c:243
 msgid "Behavior"
-msgstr "Мінез-құлығы"
+msgstr "Жұмыс тәртібі"
 
 #: panel-plugin/xkb-dialog.c:256
 msgid "Manage layout:"
-msgstr "Жайманы орнату:"
+msgstr "Жайманы басқару:"
 
 #: panel-plugin/xkb-dialog.c:262
 msgid "globally"
-msgstr "глобалды"
+msgstr "бүкіл жүйеде"
 
 #: panel-plugin/xkb-dialog.c:263
 msgid "per window"
@@ -104,7 +104,7 @@ msgid ""
 "Use <a href=\"keyboard-settings:\">Keyboard Settings</a> to set available "
 "layouts; reopen this dialog to load changes. New windows start with '%s' "
 "(default layout), except as specified for the other layouts:"
-msgstr "Қолжетімді жаймаларды көру үшін, <a href=\"keyboard-settings:\">Пернетақта баптаулары</a> қолданыңыз; өзгерістерді жүктеу үшін, бұл сұхбатты қайта ашыңыз. Жаңа терезелер '%s' (үнсіз келісім) жаймасымен басталады, тек басқа жаймалар үшін көрсетілгеннен бөлек:"
+msgstr "Қолжетімді жаймаларды орнату үшін <a href=\"keyboard-settings:\">Пернетақта баптаулары</a> бөлімін қолданыңыз. Өзгерістерді жүктеу үшін осы сұхбат терезесін қайта ашыңыз. Төменде басқа жайма көрсетілмесе, жаңа терезелерде «%s» бастапқы жаймасы қолданылады:"
 
 #: panel-plugin/xkb-dialog.c:308
 msgid "Window classes, comma-separated:"
@@ -124,7 +124,7 @@ msgstr "%s (жайма %d):"
 msgid ""
 "Enter a comma-separated list of window classes which will default to this "
 "layout."
-msgstr "Бұл жайманы үнсіз келісім бойынша қолданатын, үтірлермен ажыратылған терезелер класстарын енгізіңіз."
+msgstr "Осы жайма бастапқыда қолданылатын терезе кластарын үтірмен бөліп енгізіңіз."
 
 #: panel-plugin/xkb-dialog.c:421
 msgid "Keyboard Layouts Plugin"
@@ -132,11 +132,11 @@ msgstr "Пернетақта жаймалары плагині"
 
 #: panel-plugin/xkb-dialog.c:423
 msgid "Allows you to configure and use multiple keyboard layouts."
-msgstr "Сізге көптеген пернетақта жаймаларын баптау мен қолдануға көмектеседі."
+msgstr "Бірнеше пернетақта жаймасын баптауға және қолдануға мүмкіндік береді."
 
 #: panel-plugin/xkb-plugin.c:200
 msgid "Unsupported windowing environment"
-msgstr "Қолдауы жоқ терезелер басқарушы ортасы"
+msgstr "Терезелер ортасына қолдау көрсетілмейді"
 
 #: panel-plugin/xkb-plugin.c:271
 msgid "Keyboard settings"
@@ -148,4 +148,4 @@ msgstr "Пернетақта жаймасы ауыстырылды"
 
 #: panel-plugin/xkb.desktop.in:5
 msgid "Keyboard layouts setup and switch plugin"
-msgstr "Пернетақта жаймаларын орнату мен ауыстыру плагині"
+msgstr "Пернетақта жаймаларын баптау және ауыстыру плагині"
